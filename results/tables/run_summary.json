@@ -1,0 +1,15 @@
+{
+  "study_area": "Район Барановки / Ревды, Свердловская область",
+  "date_before": "2026-06-27",
+  "date_after": "2026-07-09",
+  "valid_pixels": 53440,
+  "pixel_area_m2": 100.0,
+  "before_water_area_ha": 14.33,
+  "after_water_area_ha": 28.45,
+  "net_change_ha": 14.12,
+  "relative_change_percent": 98.53,
+  "model_repo": "https://github.com/kimbielby/Sentinel-Flood-Mapper.git",
+  "model_repo_commit": "3ed706a1a370efd3a4626d1b3a01070e59153aa8",
+  "model_checkpoint": "/content/drive/MyDrive/AkvaStrazh/models/best_model.pt",
+  "threshold": 0.5
+}
