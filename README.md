@@ -1,5 +1,13 @@
 # АкваСтраж — мониторинг изменений водной поверхности по данным Sentinel-1
 
+## Быстрый доступ и скачивание
+
+[![Открыть в Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/e-a-fast/AkvaStrazh/blob/main/AkvaStrazh.ipynb)
+
+- [Скачать ноутбук AkvaStrazh.ipynb](https://github.com/e-a-fast/AkvaStrazh/raw/refs/heads/main/AkvaStrazh.ipynb)
+- [Скачать итоговый отчёт DOCX](https://github.com/e-a-fast/AkvaStrazh/raw/refs/heads/main/AkvaStrazh_report.docx)
+- [Скачать весь проект (ZIP)](https://github.com/e-a-fast/AkvaStrazh/archive/refs/heads/main.zip)
+
 ## О проекте
 
 **АкваСтраж** — учебный прототип системы мониторинга изменений водной поверхности на основе данных дистанционного зондирования Земли (ДЗЗ) и методов машинного обучения.
